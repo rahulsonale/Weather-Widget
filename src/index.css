@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+html,
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(
+    193deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(166, 48, 209, 1) 50%,
+    rgba(0, 212, 255, 1) 98%
+  );
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+h1 {
+  font-family: "Rouge Script", cursive;
+}
